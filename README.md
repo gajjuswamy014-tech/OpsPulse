@@ -135,6 +135,6 @@ Each activity will include:
 - Independent verification performed.
 - Final outcome.
 
-## Author
+## Gajanana
 
 Developed as a MERN Stack Technical Assessment Project.
